@@ -16,7 +16,12 @@ const observer = new IntersectionObserver((entries) => {
             observer.unobserve(entry.target);
         }
     });
-}, { threshold: 0.12 });
+}, {
+    // Trigger on pixels, not a ratio: long diary entries on small screens
+    // can never have a fixed percentage of their height visible at once.
+    threshold: 0,
+    rootMargin: "0px 0px -60px 0px"
+});
 
 document.querySelectorAll(".reveal").forEach(el => observer.observe(el));
 

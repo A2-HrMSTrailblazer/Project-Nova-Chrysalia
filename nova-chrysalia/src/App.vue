@@ -1,7 +1,15 @@
-<script setup>
-import HelloWorld from './components/HelloWorld.vue'
+<script setup lang="ts">
+import { RouterView } from 'vue-router'
+import Footer from '@/components/layout/Footer.vue'
+import Navbar from '@/components/layout/Navbar.vue'
+import PetalOverlay from '@/components/layout/PetalOverlay.vue'
 </script>
 
 <template>
-  <HelloWorld />
+  <PetalOverlay />
+  <Navbar />
+  <main>
+    <RouterView />
+  </main>
+  <Footer />
 </template>
