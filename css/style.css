@@ -439,7 +439,7 @@ blockquote {
         background: rgba(255,250,242,.96);
         border: 1px solid var(--line);
     }
-    .two-column, .character-layout { grid-template-columns: 1fr; }
+    .two-column, .character-layout { grid-template-columns: minmax(0, 1fr); }
     .place-grid { grid-template-columns: repeat(2, 1fr); }
 }
 
@@ -450,5 +450,7 @@ blockquote {
     .diary-paper { padding: 1.5rem; }
     .diary-body p { font-size: .98rem; }
     .entry-meta { flex-direction: column; gap: .2rem; }
-    .next-city { padding: 1.5rem 2rem; }
+    .timeline-card { padding: 2rem 1rem; }
+    .next-city { padding: 1.5rem 1rem; }
+    .next-city strong { font-size: min(3rem, 13vw); }
 }
